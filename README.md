@@ -3,7 +3,7 @@
 Game Flappy Bird berbasis Android menggunakan Unity Engine.
 
 ## Download APK
-File APK ada di folder `APK/`
+File APK ada di folder `APLIKASI/`
 
 ## Cara Buka di Unity
 1. Download repository ini
