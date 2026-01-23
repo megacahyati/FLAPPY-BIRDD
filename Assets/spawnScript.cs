@@ -1,0 +1,23 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class spawnScript : MonoBehaviour
+{
+    float time = 0;
+    float timer = 1;
+    public GameObject pipa;
+    // Start is called before the first frame update
+    void Update()
+    {
+        if (time <= 0)
+        {
+            Instantiate(pipa, transform.position, Quaternion.identity);
+            time = timer;
+        }
+        else
+        {
+            time -= Time.deltaTime;
+        }
+    }
+}
